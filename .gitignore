@@ -1,0 +1,12 @@
+# Build artifacts
+/remarkable-extractor
+/extractor
+*.test
+*.out
+
+# User input/output
+*.pdf
+*.md
+!README.md
+
+.DS_Store
