@@ -1,4 +1,4 @@
-module remarkable-extractor
+module github.com/hfrdmnk/remarkable-extractor
 
 go 1.26
 

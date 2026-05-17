@@ -52,7 +52,7 @@ Output looks like:
 
 ## Page 7
 
-- [yellow] This is anothe rhighlight.
+- [yellow] This is another highlight.
 ```
 
 ## How it works
